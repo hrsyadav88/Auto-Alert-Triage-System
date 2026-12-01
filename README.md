@@ -3,7 +3,7 @@
 > **AI-Powered SOC Alert Triage and Prioritization Platform**  
 > Reduces alert fatigue by combining ML classification, threat intelligence enrichment, risk scoring, and automated response playbooks.
 
-[![CI](https://github.com/YOUR_USERNAME/Auto-Alert-Triage-System/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/Auto-Alert-Triage-System/actions)
+[![CI](https://github.com/hrsyadav88/Auto-Alert-Triage-System/actions/workflows/ci.yml/badge.svg)](https://github.com/hrsyadav88/Auto-Alert-Triage-System/actions)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.111-green)](https://fastapi.tiangolo.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -125,7 +125,7 @@ Risk Score = (Severity × 0.4 + ThreatIntel × 0.3 + Frequency × 0.2 + ML_Prob 
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/Auto-Alert-Triage-System.git
+git clone https://github.com/hrsyadav88/Auto-Alert-Triage-System.git
 cd Auto-Alert-Triage-System
 
 # 2. Create virtual environment

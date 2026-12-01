@@ -19,9 +19,10 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install fastapi uvicorn[standard] pandas numpy scikit-learn \
-            xgboost lightgbm joblib requests python-dotenv pydantic \
-            httpx pytest pytest-asyncio
+          pip install --upgrade pip
+          pip install fastapi "uvicorn[standard]" pandas numpy scikit-learn \
+            joblib requests python-dotenv pydantic httpx \
+            pytest pytest-asyncio
 
       - name: Generate dataset
         run: python data/generate_dataset.py

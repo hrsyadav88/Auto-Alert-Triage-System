@@ -19,7 +19,7 @@ class TestRiskScoring:
 
     def test_min_score(self):
         score = compute_risk_score("Low", 0.0, 0, 0.0)
-        assert score == 0.0
+        assert score == 10.0  # Low severity (1/4) × 0.4 × 100 = 10.0
 
     def test_medium_case(self):
         score = compute_risk_score("High", 0.5, 10, 0.7)
